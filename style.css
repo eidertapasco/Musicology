@@ -1,0 +1,212 @@
+:root{ 
+    --primary-color: #F2490C;
+    --secondary-color: #262626;
+    --text-color: #FFFFFF;
+    --background-dark: #1a1a1a;
+    --font-size-base: 1.6rem;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    font-size: 62.5%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text-color);
+    background-color: var(--background-dark);
+    line-height: 1.6;
+}
+
+.header{
+    background-color: var(--secondary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 4rem;
+}
+
+.header__logo{
+    width: 60px;
+    height: auto;
+}
+.header__search-icon{
+    width: 30px;
+    height: auto;
+}
+
+.main > section{
+    width: 100%;
+    min-height: 100%;
+    overflow: hidden;
+}
+/*----------------HERO SECTION---------------------*/
+.hero{
+    /* width: 100%;
+    height: 100%; */
+    min-height: 100vh;
+    background-image: url("./images/background.png");
+    background-size: cover; /*ocupa el tamaño de su contenedor*/
+    background-position: center;
+    padding: 6rem 4rem;
+    display: flex;
+    align-items: center;
+    /* text-align: start; Potencial a eliminar */
+}
+
+.hero__title{
+    font-size: 5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.hero__description{
+    font-size: var(--font-size-base);
+    max-width: 60rem;
+    /* margin: 0 start 2rem; auto no, porque lo centra */
+    margin-bottom: 2rem;
+}
+
+.hero-btn{
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 1rem 2rem;
+    border-radius: 1.5rem;
+    font-size: var(--font-size-base);
+    font-weight: bold;
+}
+
+/*-------------TOUR SECTION--------------------*/
+.tour{
+    background-color: var(--primary-color);
+    padding: 5rem 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tour__title{
+    font-size: 3.2rem;
+    margin-bottom: 1rem;
+}
+
+.tour__description{
+    font-size: var(--font-size-base);
+    max-width: 600px;
+    margin: 0 auto 3rem;
+}
+
+.tour__cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+/*INDIVIDUALS CARDS*/
+.tour__card{
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    border-radius: 1rem;
+    overflow: hidden;
+    width: 250px;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.tour__image{
+    width: 100%;
+    height: auto;
+    margin-bottom: 1rem;
+}
+
+.tour__location{
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.tour__text,
+.tour__description{
+    font-size: var(--font-size-base);
+}
+
+/*----------PRICING SECTION------------*/
+.pricing{
+    background-color: var(--secondary-color);
+    padding: 5rem 2rem;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pricing__title{
+    font-size: 3.2rem;
+    margin-bottom: 1rem;
+}
+
+.pricing__description{
+    font-size: var(--font-size-base);
+    max-width: 600px;
+    margin: 0 auto 3rem;
+}
+
+.pricing__cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.pricing__card{
+    background-color: var(--primary-color);
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 250px;
+    text-align: center;
+}
+
+.pricing__icon{
+    width: 50px;
+    margin-bottom: 1rem;
+}
+
+.pricing__plan{
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.pricing__text{
+    font-size: var(--font-size-base);
+    margin-bottom: 1.5rem;
+}
+
+.pricing__price{
+    display: inline-block;
+    background-color: #333;
+    color: var(--text-color);
+    text-decoration: none;
+    padding: 0.8rem 1.6rem;
+    border-radius: 1rem;
+    font-size: var(--font-size-base);
+}
+
+/*-------------FOOTER---------------*/
+.footer{
+    background-color: var(--primary-color);
+    padding: 2rem;
+    text-align: center;
+    font-size: 1.4rem;
+    color: var(--text-color);
+}
